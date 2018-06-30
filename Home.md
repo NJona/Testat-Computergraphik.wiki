@@ -1,0 +1,12 @@
+# Testat Computergrafik 
+
+## Navigation im Hauptmenü:
+
+- Pfeiltasten um die Buttons auszuwählen
+- Eingabe um einen Button zu aktivieren
+
+## Player Controls:
+- W,A,S,D zum laufen
+- Leertaste zum springen (Aufgabe 1)
+- Linksklick um einen Ball zu schießen (Aufgabe 1)
+- Maus um Kamera zu rotieren
